@@ -1,0 +1,9 @@
+.venv/
+venv/
+browser-profile/
+.env
+__pycache__/
+*.db
+.idea/
+.DS_Store
+*.log
